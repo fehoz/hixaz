@@ -1,0 +1,4 @@
+[project]
+name = "hixaz"
+version = "0.1.0"
+description = "hixaz: compact net utility for spf flatten (python)"
